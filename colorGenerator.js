@@ -43,6 +43,7 @@ function updatePalette(colors) {
         hexnumbers.textContent = color; 
     });
 }
+// kdmahthai
 paletteContainer.addEventListener("click", function (e) { 
     if (e.target.classList.contains('copy-btn')) { 
         const hexValuee = e.target.previousElementSibling.textContent; 
